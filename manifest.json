@@ -1,0 +1,17 @@
+{
+  "name": "Golden Nest Poultry Home",
+  "short_name": "Golden Nest",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f6f2",
+  "theme_color": "#236b3a",
+  "description": "Offline poultry farm records and UGX accounting",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
